@@ -1,0 +1,17 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","21677","Login with invalid emails","","2026-07-21","passed","2026-07-21","","Data Driven Invalid Login","Login with invalid emails",""
+"  As a user
+  I want to view upcoming Honda bikes
+  So that I can check models under 4Lac","47503","Display Honda upcoming bikes under 4Lac","","2026-07-21","passed","2026-07-21","","Upcoming Honda Bikes","Display Honda upcoming bikes under 4Lac",""
+"  As a user
+  I want to view popular used cars in Chennai
+  So that I can explore available models","26071","Display popular used cars in Chennai","","2026-07-21","passed","2026-07-21","","Popular Used Cars in Chennai","Display popular used cars in Chennai",""
+"  As a user
+  I want to view popular used cars in Chennai
+  So that I can explore available models","20565","Display popular used cars in Chennai","","2026-07-21","passed","2026-07-21","","Popular Used Cars in Chennai","Display popular used cars in Chennai",""
+"","28050","Login with invalid emails","","2026-07-21","passed","2026-07-21","","Data Driven Invalid Login","Login with invalid emails",""
+"","20788","Login with invalid emails","","2026-07-21","passed","2026-07-21","","Data Driven Invalid Login","Login with invalid emails",""
+"  As a user
+  I want to view upcoming Honda bikes
+  So that I can check models under 4Lac","28444","Display Honda upcoming bikes under 4Lac","","2026-07-21","passed","2026-07-21","","Upcoming Honda Bikes","Display Honda upcoming bikes under 4Lac",""
+"","20969","Login with invalid emails","","2026-07-21","passed","2026-07-21","","Data Driven Invalid Login","Login with invalid emails",""

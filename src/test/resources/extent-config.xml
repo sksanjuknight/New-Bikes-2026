@@ -1,0 +1,10 @@
+<extentreports>
+    <configuration>
+        <theme>dark</theme>
+        <encoding>UTF-8</encoding>
+        <protocol>HTTPS</protocol>
+        <timelineEnabled>true</timelineEnabled>
+        <documentTitle>New_Bikes_2026 Automation Report</documentTitle>
+        <reportName>ZigWheels Test Execution</reportName>
+    </configuration>
+</extentreports>
